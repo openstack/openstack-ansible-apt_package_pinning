@@ -1,6 +1,7 @@
 ---
 driver:
   name: docker
+  enabled: false
 
 platforms:
   - name: "apt_package_pinning-${MOLECULE_SCENARIO_NAME}"
